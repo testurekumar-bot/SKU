@@ -1,0 +1,5 @@
+{
+  "name": "GT Blazer SKU Generator",
+  "description": "A specialized tool to generate, manage, and export complex fashion SKU combinations to Excel. Features automatic ID sequencing, variant logic, and one-click clipboard export.",
+  "requestFramePermissions": []
+}
